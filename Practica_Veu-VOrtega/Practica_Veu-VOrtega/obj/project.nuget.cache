@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GBC9d3W2LlY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\berna\\source\\repos\\Practica_Veu-VOrtega\\Practica_Veu-VOrtega\\Practica_Veu-VOrtega.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\berna\\.nuget\\packages\\system.speech\\8.0.0\\system.speech.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
